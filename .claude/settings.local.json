@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Notion__notion-search",
+      "mcp__claude_ai_Notion__notion-fetch",
+      "Bash(tail:*)",
+      "Bash(npm init:*)",
+      "Bash(timeout 10 npm run:*)",
+      "Bash(npm run:*)",
+      "Bash(cmd.exe /c start http://localhost:3001 2>/dev/null || xdg-open http://localhost:3001 2>/dev/null || open http://localhost:3001 2>/dev/null)",
+      "Bash(hostname:*)",
+      "Bash(pkill:*)",
+      "WebFetch(domain:www.linkedin.com)",
+      "mcp__claude_ai_Notion__notion-update-page",
+      "Bash(rm -f /mnt/s/claude/elias-landing/.next/dev/lock && npx next dev 2>&1)",
+      "Bash(rm -f /mnt/s/claude/elias-landing/.next/dev/lock && npx next dev --port 3000 2>&1)",
+      "Bash(gh auth:*)",
+      "Bash(git:*)"
+    ]
+  }
+}
